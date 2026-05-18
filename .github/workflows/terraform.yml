@@ -26,3 +26,9 @@ jobs:
 
       - name: Terraform Validate
         run: terraform validate
+
+      - name: Install Checkov
+        run: pip install checkov
+
+      - name: Run Checkov
+        run: checkov -d .
